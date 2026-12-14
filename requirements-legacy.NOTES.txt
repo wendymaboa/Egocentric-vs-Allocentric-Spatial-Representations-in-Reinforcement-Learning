@@ -1,0 +1,1 @@
+python 3.10.20; build tools: pip<24.1 setuptools<66 wheel<0.40; gym needs --no-build-isolation; torch from https://download.pytorch.org/whl/cu128
